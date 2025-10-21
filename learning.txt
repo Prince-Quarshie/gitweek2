@@ -1,0 +1,1 @@
+I learnt about how to initialize and use git to stage and commit a file.
