@@ -1,0 +1,3 @@
+Build real-world projects that solve everyday problems and help people use technology
+ more effectively.
+Master key programming languages and frameworks.
